@@ -19,7 +19,7 @@ env/
 # =========================
 # TensorFlow / PyTorch / ML Models
 # =========================
-*.h5
+
 *.hdf5
 *.pb
 *.ckpt
